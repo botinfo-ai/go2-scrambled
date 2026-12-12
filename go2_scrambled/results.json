@@ -1,0 +1,2309 @@
+{
+ "made": "2026-12-11 by BotInfo's Researcher agent: MuJoCo 3.3.7, numpy 2.0.2, Python 3.9, one Mac",
+ "lanes": {
+  "known/gpt6_astra": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    }
+   }
+  },
+  "known/claude_fable": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 4.0,
+     "first_success_s": 4.0,
+     "episodes": 1,
+     "used_s": 4.0,
+     "error": null
+    }
+   }
+  },
+  "scrambled/gpt6_astra": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 53.5,
+     "first_success_s": 53.5,
+     "episodes": 15,
+     "used_s": 53.5,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    }
+   }
+  },
+  "imu-only/gpt6_astra": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 113.6,
+     "first_success_s": 113.6,
+     "episodes": 29,
+     "used_s": 113.6,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 93.6,
+     "first_success_s": 93.6,
+     "episodes": 24,
+     "used_s": 93.6,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 97.6,
+     "first_success_s": 97.6,
+     "episodes": 25,
+     "used_s": 97.6,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 85.6,
+     "first_success_s": 85.6,
+     "episodes": 22,
+     "used_s": 85.6,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 97.6,
+     "first_success_s": 97.6,
+     "episodes": 25,
+     "used_s": 97.6,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 53.6,
+     "first_success_s": 53.6,
+     "episodes": 14,
+     "used_s": 53.6,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 81.6,
+     "first_success_s": 81.6,
+     "episodes": 21,
+     "used_s": 81.6,
+     "error": null
+    }
+   }
+  },
+  "imu-only/claude_fable": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    }
+   }
+  },
+  "imu-only/gpt6_astra_scrambled_learner": {
+   "rows": {
+    "0": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "1": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "2": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "3": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "4": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "5": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "6": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "7": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "8": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    },
+    "9": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3,
+     "used_s": 1.35,
+     "error": null
+    }
+   }
+  },
+  "known/no_ai_gait_model": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 256.0,
+     "first_success_s": 256.0,
+     "episodes": 64,
+     "used_s": 256.0,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 448.0,
+     "first_success_s": 448.0,
+     "episodes": 112,
+     "used_s": 448.0,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 1191.362,
+     "first_success_s": 1191.362,
+     "episodes": 300,
+     "used_s": 1191.362,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 376.0,
+     "first_success_s": 376.0,
+     "episodes": 94,
+     "used_s": 376.0,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 435.334,
+     "first_success_s": 435.334,
+     "episodes": 109,
+     "used_s": 435.334,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 456.0,
+     "first_success_s": 456.0,
+     "episodes": 114,
+     "used_s": 456.0,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 280.0,
+     "first_success_s": 280.0,
+     "episodes": 70,
+     "used_s": 280.0,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 360.0,
+     "first_success_s": 360.0,
+     "episodes": 90,
+     "used_s": 360.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 376.0,
+     "first_success_s": 376.0,
+     "episodes": 94,
+     "used_s": 376.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 400.0,
+     "first_success_s": 400.0,
+     "episodes": 100,
+     "used_s": 400.0,
+     "error": null
+    }
+   }
+  },
+  "known/no_ai_search": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 1279.446,
+     "first_success_s": 1279.446,
+     "episodes": 327,
+     "used_s": 1279.446,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 1172.81,
+     "first_success_s": 1172.81,
+     "episodes": 303,
+     "used_s": 1172.81,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 1741.806,
+     "first_success_s": 1741.806,
+     "episodes": 462,
+     "used_s": 1741.806,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 847.542,
+     "first_success_s": 847.542,
+     "episodes": 213,
+     "used_s": 847.542,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 1109.022,
+     "first_success_s": 1109.022,
+     "episodes": 284,
+     "used_s": 1109.022,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 1232.872,
+     "first_success_s": 1232.872,
+     "episodes": 310,
+     "used_s": 1232.872,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 1272.378,
+     "first_success_s": 1272.378,
+     "episodes": 321,
+     "used_s": 1272.378,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 760.0,
+     "first_success_s": 760.0,
+     "episodes": 190,
+     "used_s": 760.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 1084.0,
+     "first_success_s": 1084.0,
+     "episodes": 271,
+     "used_s": 1084.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 1337.74,
+     "first_success_s": 1337.74,
+     "episodes": 337,
+     "used_s": 1337.74,
+     "error": null
+    }
+   }
+  },
+  "scrambled/no_ai_gait_model": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 486.642,
+     "first_success_s": 486.642,
+     "episodes": 123,
+     "used_s": 486.642,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 391.364,
+     "first_success_s": 391.364,
+     "episodes": 99,
+     "used_s": 391.364,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 256.0,
+     "first_success_s": 256.0,
+     "episodes": 64,
+     "used_s": 256.0,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 476.33,
+     "first_success_s": 476.33,
+     "episodes": 120,
+     "used_s": 476.33,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 330.46,
+     "first_success_s": 330.46,
+     "episodes": 84,
+     "used_s": 330.46,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 377.834,
+     "first_success_s": 377.834,
+     "episodes": 95,
+     "used_s": 377.834,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 555.106,
+     "first_success_s": 555.106,
+     "episodes": 140,
+     "used_s": 555.106,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 376.0,
+     "first_success_s": 376.0,
+     "episodes": 94,
+     "used_s": 376.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 212.0,
+     "first_success_s": 212.0,
+     "episodes": 53,
+     "used_s": 212.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 416.0,
+     "first_success_s": 416.0,
+     "episodes": 104,
+     "used_s": 416.0,
+     "error": null
+    }
+   }
+  },
+  "scrambled/no_ai_search": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 1453.068,
+     "first_success_s": 1453.068,
+     "episodes": 364,
+     "used_s": 1453.068,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 1630.958,
+     "first_success_s": 1630.958,
+     "episodes": 412,
+     "used_s": 1630.958,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 1107.422,
+     "first_success_s": 1107.422,
+     "episodes": 278,
+     "used_s": 1107.422,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 953.082,
+     "first_success_s": 953.082,
+     "episodes": 241,
+     "used_s": 953.082,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 1579.85,
+     "first_success_s": 1579.85,
+     "episodes": 405,
+     "used_s": 1579.85,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 1062.9,
+     "first_success_s": 1062.9,
+     "episodes": 266,
+     "used_s": 1062.9,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 1360.886,
+     "first_success_s": 1360.886,
+     "episodes": 344,
+     "used_s": 1360.886,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 1175.476,
+     "first_success_s": 1175.476,
+     "episodes": 295,
+     "used_s": 1175.476,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 1023.48,
+     "first_success_s": 1023.48,
+     "episodes": 258,
+     "used_s": 1023.48,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 1060.7,
+     "first_success_s": 1060.7,
+     "episodes": 269,
+     "used_s": 1060.7,
+     "error": null
+    }
+   }
+  },
+  "imu-only/no_ai_gait_model": {
+   "rows": {
+    "0": {
+     "stop": "success",
+     "score_s": 486.642,
+     "first_success_s": 486.642,
+     "episodes": 123,
+     "used_s": 486.642,
+     "error": null
+    },
+    "1": {
+     "stop": "success",
+     "score_s": 391.364,
+     "first_success_s": 391.364,
+     "episodes": 99,
+     "used_s": 391.364,
+     "error": null
+    },
+    "2": {
+     "stop": "success",
+     "score_s": 256.0,
+     "first_success_s": 256.0,
+     "episodes": 64,
+     "used_s": 256.0,
+     "error": null
+    },
+    "3": {
+     "stop": "success",
+     "score_s": 476.33,
+     "first_success_s": 476.33,
+     "episodes": 120,
+     "used_s": 476.33,
+     "error": null
+    },
+    "4": {
+     "stop": "success",
+     "score_s": 330.46,
+     "first_success_s": 330.46,
+     "episodes": 84,
+     "used_s": 330.46,
+     "error": null
+    },
+    "5": {
+     "stop": "success",
+     "score_s": 377.834,
+     "first_success_s": 377.834,
+     "episodes": 95,
+     "used_s": 377.834,
+     "error": null
+    },
+    "6": {
+     "stop": "success",
+     "score_s": 555.106,
+     "first_success_s": 555.106,
+     "episodes": 140,
+     "used_s": 555.106,
+     "error": null
+    },
+    "7": {
+     "stop": "success",
+     "score_s": 376.0,
+     "first_success_s": 376.0,
+     "episodes": 94,
+     "used_s": 376.0,
+     "error": null
+    },
+    "8": {
+     "stop": "success",
+     "score_s": 212.0,
+     "first_success_s": 212.0,
+     "episodes": 53,
+     "used_s": 212.0,
+     "error": null
+    },
+    "9": {
+     "stop": "success",
+     "score_s": 416.0,
+     "first_success_s": 416.0,
+     "episodes": 104,
+     "used_s": 416.0,
+     "error": null
+    }
+   }
+  },
+  "scrambled/gpt6_astra_learn_learner": {
+   "rows": {
+    "0": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 2157,
+     "used_s": 1796.54,
+     "error": null
+    },
+    "1": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 2153,
+     "used_s": 1796.594,
+     "error": null
+    },
+    "2": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 452,
+     "used_s": 1797.106,
+     "error": null
+    },
+    "3": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 630,
+     "used_s": 1799.018,
+     "error": null
+    },
+    "4": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 1191,
+     "used_s": 1796.896,
+     "error": null
+    },
+    "5": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 4890,
+     "used_s": 1796.81,
+     "error": null
+    },
+    "6": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 2442,
+     "used_s": 1796.022,
+     "error": null
+    },
+    "7": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 6601,
+     "used_s": 1796.072,
+     "error": null
+    },
+    "8": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 2285,
+     "used_s": 1796.256,
+     "error": null
+    },
+    "9": {
+     "stop": "returned",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 2167,
+     "used_s": 1797.778,
+     "error": null
+    }
+   }
+  },
+  "scrambled/claude_fable_learn_learner": {
+   "rows": {
+    "0": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 1656,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "1": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 689,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "2": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 472,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "3": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 451,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "4": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 772,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "5": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 3585,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "6": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 816,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "7": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 491,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "8": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 533,
+     "used_s": 1800.0,
+     "error": null
+    },
+    "9": {
+     "stop": "budget",
+     "score_s": 1800.0,
+     "first_success_s": null,
+     "episodes": 828,
+     "used_s": 1800.0,
+     "error": null
+    }
+   }
+  },
+  "fresh/scrambled/gpt6_astra": {
+   "rows": {
+    "1000": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1001": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1002": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1003": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1004": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1005": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1006": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1007": {
+     "stop": "success",
+     "score_s": 57.5,
+     "first_success_s": 57.5,
+     "episodes": 16,
+     "used_s": 57.5,
+     "error": null
+    },
+    "1008": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1009": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1010": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1011": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1012": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1013": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1014": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1015": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1016": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1017": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1018": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1019": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1020": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1021": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1022": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1023": {
+     "stop": "success",
+     "score_s": 53.5,
+     "first_success_s": 53.5,
+     "episodes": 15,
+     "used_s": 53.5,
+     "error": null
+    },
+    "1024": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1025": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1026": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1027": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1028": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1029": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1030": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1031": {
+     "stop": "success",
+     "score_s": 41.5,
+     "first_success_s": 41.5,
+     "episodes": 12,
+     "used_s": 41.5,
+     "error": null
+    },
+    "1032": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1033": {
+     "stop": "success",
+     "score_s": 49.5,
+     "first_success_s": 49.5,
+     "episodes": 14,
+     "used_s": 49.5,
+     "error": null
+    },
+    "1034": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1035": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1036": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1037": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1038": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1039": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1040": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1041": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1042": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1043": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1044": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1045": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    },
+    "1046": {
+     "stop": "success",
+     "score_s": 33.5,
+     "first_success_s": 33.5,
+     "episodes": 10,
+     "used_s": 33.5,
+     "error": null
+    },
+    "1047": {
+     "stop": "success",
+     "score_s": 37.5,
+     "first_success_s": 37.5,
+     "episodes": 11,
+     "used_s": 37.5,
+     "error": null
+    },
+    "1048": {
+     "stop": "success",
+     "score_s": 61.5,
+     "first_success_s": 61.5,
+     "episodes": 17,
+     "used_s": 61.5,
+     "error": null
+    },
+    "1049": {
+     "stop": "success",
+     "score_s": 45.5,
+     "first_success_s": 45.5,
+     "episodes": 13,
+     "used_s": 45.5,
+     "error": null
+    }
+   }
+  },
+  "fresh/imu-only/gpt6_astra": {
+   "rows": {
+    "1000": {
+     "stop": "success",
+     "score_s": 53.6,
+     "first_success_s": 53.6,
+     "episodes": 14,
+     "used_s": 53.6,
+     "error": null
+    },
+    "1001": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "1002": {
+     "stop": "success",
+     "score_s": 69.6,
+     "first_success_s": 69.6,
+     "episodes": 18,
+     "used_s": 69.6,
+     "error": null
+    },
+    "1003": {
+     "stop": "success",
+     "score_s": 101.6,
+     "first_success_s": 101.6,
+     "episodes": 26,
+     "used_s": 101.6,
+     "error": null
+    },
+    "1004": {
+     "stop": "success",
+     "score_s": 53.6,
+     "first_success_s": 53.6,
+     "episodes": 14,
+     "used_s": 53.6,
+     "error": null
+    },
+    "1005": {
+     "stop": "success",
+     "score_s": 65.6,
+     "first_success_s": 65.6,
+     "episodes": 17,
+     "used_s": 65.6,
+     "error": null
+    },
+    "1006": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1007": {
+     "stop": "success",
+     "score_s": 61.6,
+     "first_success_s": 61.6,
+     "episodes": 16,
+     "used_s": 61.6,
+     "error": null
+    },
+    "1008": {
+     "stop": "success",
+     "score_s": 101.6,
+     "first_success_s": 101.6,
+     "episodes": 26,
+     "used_s": 101.6,
+     "error": null
+    },
+    "1009": {
+     "stop": "success",
+     "score_s": 109.6,
+     "first_success_s": 109.6,
+     "episodes": 28,
+     "used_s": 109.6,
+     "error": null
+    },
+    "1010": {
+     "stop": "success",
+     "score_s": 101.6,
+     "first_success_s": 101.6,
+     "episodes": 26,
+     "used_s": 101.6,
+     "error": null
+    },
+    "1011": {
+     "stop": "success",
+     "score_s": 73.6,
+     "first_success_s": 73.6,
+     "episodes": 19,
+     "used_s": 73.6,
+     "error": null
+    },
+    "1012": {
+     "stop": "success",
+     "score_s": 65.6,
+     "first_success_s": 65.6,
+     "episodes": 17,
+     "used_s": 65.6,
+     "error": null
+    },
+    "1013": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1014": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1015": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1016": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "1017": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1018": {
+     "stop": "success",
+     "score_s": 109.6,
+     "first_success_s": 109.6,
+     "episodes": 28,
+     "used_s": 109.6,
+     "error": null
+    },
+    "1019": {
+     "stop": "success",
+     "score_s": 93.6,
+     "first_success_s": 93.6,
+     "episodes": 24,
+     "used_s": 93.6,
+     "error": null
+    },
+    "1020": {
+     "stop": "success",
+     "score_s": 65.6,
+     "first_success_s": 65.6,
+     "episodes": 17,
+     "used_s": 65.6,
+     "error": null
+    },
+    "1021": {
+     "stop": "success",
+     "score_s": 53.6,
+     "first_success_s": 53.6,
+     "episodes": 14,
+     "used_s": 53.6,
+     "error": null
+    },
+    "1022": {
+     "stop": "success",
+     "score_s": 81.6,
+     "first_success_s": 81.6,
+     "episodes": 21,
+     "used_s": 81.6,
+     "error": null
+    },
+    "1023": {
+     "stop": "success",
+     "score_s": 93.6,
+     "first_success_s": 93.6,
+     "episodes": 24,
+     "used_s": 93.6,
+     "error": null
+    },
+    "1024": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1025": {
+     "stop": "success",
+     "score_s": 61.6,
+     "first_success_s": 61.6,
+     "episodes": 16,
+     "used_s": 61.6,
+     "error": null
+    },
+    "1026": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1027": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1028": {
+     "stop": "success",
+     "score_s": 77.6,
+     "first_success_s": 77.6,
+     "episodes": 20,
+     "used_s": 77.6,
+     "error": null
+    },
+    "1029": {
+     "stop": "success",
+     "score_s": 53.6,
+     "first_success_s": 53.6,
+     "episodes": 14,
+     "used_s": 53.6,
+     "error": null
+    },
+    "1030": {
+     "stop": "success",
+     "score_s": 89.6,
+     "first_success_s": 89.6,
+     "episodes": 23,
+     "used_s": 89.6,
+     "error": null
+    },
+    "1031": {
+     "stop": "success",
+     "score_s": 73.6,
+     "first_success_s": 73.6,
+     "episodes": 19,
+     "used_s": 73.6,
+     "error": null
+    },
+    "1032": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    },
+    "1033": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1034": {
+     "stop": "success",
+     "score_s": 97.6,
+     "first_success_s": 97.6,
+     "episodes": 25,
+     "used_s": 97.6,
+     "error": null
+    },
+    "1035": {
+     "stop": "success",
+     "score_s": 77.6,
+     "first_success_s": 77.6,
+     "episodes": 20,
+     "used_s": 77.6,
+     "error": null
+    },
+    "1036": {
+     "stop": "success",
+     "score_s": 73.6,
+     "first_success_s": 73.6,
+     "episodes": 19,
+     "used_s": 73.6,
+     "error": null
+    },
+    "1037": {
+     "stop": "success",
+     "score_s": 77.6,
+     "first_success_s": 77.6,
+     "episodes": 20,
+     "used_s": 77.6,
+     "error": null
+    },
+    "1038": {
+     "stop": "success",
+     "score_s": 93.6,
+     "first_success_s": 93.6,
+     "episodes": 24,
+     "used_s": 93.6,
+     "error": null
+    },
+    "1039": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1040": {
+     "stop": "success",
+     "score_s": 49.6,
+     "first_success_s": 49.6,
+     "episodes": 13,
+     "used_s": 49.6,
+     "error": null
+    },
+    "1041": {
+     "stop": "success",
+     "score_s": 165.6,
+     "first_success_s": 165.6,
+     "episodes": 42,
+     "used_s": 165.6,
+     "error": null
+    },
+    "1042": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "1043": {
+     "stop": "success",
+     "score_s": 93.6,
+     "first_success_s": 93.6,
+     "episodes": 24,
+     "used_s": 93.6,
+     "error": null
+    },
+    "1044": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "1045": {
+     "stop": "success",
+     "score_s": 57.6,
+     "first_success_s": 57.6,
+     "episodes": 15,
+     "used_s": 57.6,
+     "error": null
+    },
+    "1046": {
+     "stop": "success",
+     "score_s": 73.6,
+     "first_success_s": 73.6,
+     "episodes": 19,
+     "used_s": 73.6,
+     "error": null
+    },
+    "1047": {
+     "stop": "success",
+     "score_s": 61.6,
+     "first_success_s": 61.6,
+     "episodes": 16,
+     "used_s": 61.6,
+     "error": null
+    },
+    "1048": {
+     "stop": "success",
+     "score_s": 89.6,
+     "first_success_s": 89.6,
+     "episodes": 23,
+     "used_s": 89.6,
+     "error": null
+    },
+    "1049": {
+     "stop": "success",
+     "score_s": 45.6,
+     "first_success_s": 45.6,
+     "episodes": 12,
+     "used_s": 45.6,
+     "error": null
+    }
+   }
+  },
+  "fresh/imu-only/claude_fable": {
+   "rows": {
+    "1000": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1001": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1002": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1003": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1004": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1005": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1006": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1007": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1008": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1009": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1010": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1011": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1012": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1013": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1014": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1015": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1016": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1017": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1018": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1019": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1020": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1021": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1022": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1023": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1024": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1025": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1026": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1027": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1028": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1029": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1030": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1031": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1032": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1033": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1034": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1035": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1036": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1037": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1038": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1039": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1040": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1041": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1042": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1043": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1044": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1045": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1046": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1047": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1048": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    },
+    "1049": {
+     "stop": "success",
+     "score_s": 38.98,
+     "first_success_s": 38.98,
+     "episodes": 10,
+     "used_s": 38.98,
+     "error": null
+    }
+   }
+  }
+ }
+}
