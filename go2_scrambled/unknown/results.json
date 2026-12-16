@@ -1,0 +1,1935 @@
+{
+ "lanes": {
+  "claude_fable_unknown": {
+   "a1": {
+    "0": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 52.0,
+     "score_s": 52.0,
+     "stop": "success",
+     "used_s": 52.0
+    },
+    "1": {
+     "episodes": 25,
+     "error": null,
+     "first_success_s": 99.004,
+     "score_s": 99.004,
+     "stop": "success",
+     "used_s": 99.004
+    },
+    "2": {
+     "episodes": 463,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.598
+    },
+    "3": {
+     "episodes": 177,
+     "error": null,
+     "first_success_s": 564.478,
+     "score_s": 564.478,
+     "stop": "success",
+     "used_s": 564.478
+    },
+    "4": {
+     "episodes": 554,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.408
+    },
+    "5": {
+     "episodes": 59,
+     "error": null,
+     "first_success_s": 227.54,
+     "score_s": 227.54,
+     "stop": "success",
+     "used_s": 227.54
+    },
+    "6": {
+     "episodes": 9,
+     "error": null,
+     "first_success_s": 30.948,
+     "score_s": 30.948,
+     "stop": "success",
+     "used_s": 30.948
+    },
+    "7": {
+     "episodes": 218,
+     "error": null,
+     "first_success_s": 846.06,
+     "score_s": 846.06,
+     "stop": "success",
+     "used_s": 846.06
+    },
+    "8": {
+     "episodes": 512,
+     "error": null,
+     "first_success_s": 1751.848,
+     "score_s": 1751.848,
+     "stop": "success",
+     "used_s": 1751.848
+    },
+    "9": {
+     "episodes": 7,
+     "error": null,
+     "first_success_s": 26.28,
+     "score_s": 26.28,
+     "stop": "success",
+     "used_s": 26.28
+    }
+   },
+   "barkour": {
+    "0": {
+     "episodes": 450,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.856
+    },
+    "1": {
+     "episodes": 225,
+     "error": null,
+     "first_success_s": 899.812,
+     "score_s": 899.812,
+     "stop": "success",
+     "used_s": 899.812
+    },
+    "2": {
+     "episodes": 449,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.1
+    },
+    "3": {
+     "episodes": 448,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.0
+    },
+    "4": {
+     "episodes": 501,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.366
+    },
+    "5": {
+     "episodes": 459,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.24
+    },
+    "6": {
+     "episodes": 449,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.754
+    },
+    "7": {
+     "episodes": 453,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.524
+    },
+    "8": {
+     "episodes": 448,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.0
+    },
+    "9": {
+     "episodes": 108,
+     "error": null,
+     "first_success_s": 432.0,
+     "score_s": 432.0,
+     "stop": "success",
+     "used_s": 432.0
+    }
+   },
+   "go1": {
+    "0": {
+     "episodes": 496,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.554
+    },
+    "1": {
+     "episodes": 68,
+     "error": null,
+     "first_success_s": 272.0,
+     "score_s": 272.0,
+     "stop": "success",
+     "used_s": 272.0
+    },
+    "2": {
+     "episodes": 538,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.166
+    },
+    "3": {
+     "episodes": 478,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1790.78
+    },
+    "4": {
+     "episodes": 477,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.454
+    },
+    "5": {
+     "episodes": 544,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.798
+    },
+    "6": {
+     "episodes": 453,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.822
+    },
+    "7": {
+     "episodes": 459,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1790.416
+    },
+    "8": {
+     "episodes": 10,
+     "error": null,
+     "first_success_s": 40.0,
+     "score_s": 40.0,
+     "stop": "success",
+     "used_s": 40.0
+    },
+    "9": {
+     "episodes": 458,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.56
+    }
+   },
+   "spot": {
+    "0": {
+     "episodes": 18,
+     "error": null,
+     "first_success_s": 53.47,
+     "score_s": 53.47,
+     "stop": "success",
+     "used_s": 53.47
+    },
+    "1": {
+     "episodes": 21,
+     "error": null,
+     "first_success_s": 41.238,
+     "score_s": 41.238,
+     "stop": "success",
+     "used_s": 41.238
+    },
+    "2": {
+     "episodes": 670,
+     "error": null,
+     "first_success_s": 1766.1,
+     "score_s": 1766.1,
+     "stop": "success",
+     "used_s": 1766.1
+    },
+    "3": {
+     "episodes": 532,
+     "error": null,
+     "first_success_s": 1762.518,
+     "score_s": 1762.518,
+     "stop": "success",
+     "used_s": 1762.518
+    },
+    "4": {
+     "episodes": 544,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1790.032
+    },
+    "5": {
+     "episodes": 393,
+     "error": null,
+     "first_success_s": 788.48,
+     "score_s": 788.48,
+     "stop": "success",
+     "used_s": 788.48
+    },
+    "6": {
+     "episodes": 4,
+     "error": null,
+     "first_success_s": 13.12,
+     "score_s": 13.12,
+     "stop": "success",
+     "used_s": 13.12
+    },
+    "7": {
+     "episodes": 36,
+     "error": null,
+     "first_success_s": 85.286,
+     "score_s": 85.286,
+     "stop": "success",
+     "used_s": 85.286
+    },
+    "8": {
+     "episodes": 11,
+     "error": null,
+     "first_success_s": 24.734,
+     "score_s": 24.734,
+     "stop": "success",
+     "used_s": 24.734
+    },
+    "9": {
+     "episodes": 587,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.334
+    }
+   }
+  },
+  "gpt6_astra_imu_only": {
+   "a1": {
+    "0": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "1": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "2": {
+     "episodes": 14,
+     "error": null,
+     "first_success_s": 53.6,
+     "score_s": 53.6,
+     "stop": "success",
+     "used_s": 53.6
+    },
+    "3": {
+     "episodes": 19,
+     "error": null,
+     "first_success_s": 73.6,
+     "score_s": 73.6,
+     "stop": "success",
+     "used_s": 73.6
+    },
+    "4": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "5": {
+     "episodes": 12,
+     "error": null,
+     "first_success_s": 45.6,
+     "score_s": 45.6,
+     "stop": "success",
+     "used_s": 45.6
+    },
+    "6": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "7": {
+     "episodes": 12,
+     "error": null,
+     "first_success_s": 45.6,
+     "score_s": 45.6,
+     "stop": "success",
+     "used_s": 45.6
+    },
+    "8": {
+     "episodes": 14,
+     "error": null,
+     "first_success_s": 53.6,
+     "score_s": 53.6,
+     "stop": "success",
+     "used_s": 53.6
+    },
+    "9": {
+     "episodes": 21,
+     "error": null,
+     "first_success_s": 81.6,
+     "score_s": 81.6,
+     "stop": "success",
+     "used_s": 81.6
+    }
+   },
+   "go1": {
+    "0": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "1": {
+     "episodes": 15,
+     "error": null,
+     "first_success_s": 57.6,
+     "score_s": 57.6,
+     "stop": "success",
+     "used_s": 57.6
+    },
+    "2": {
+     "episodes": 19,
+     "error": null,
+     "first_success_s": 73.6,
+     "score_s": 73.6,
+     "stop": "success",
+     "used_s": 73.6
+    },
+    "3": {
+     "episodes": 19,
+     "error": null,
+     "first_success_s": 73.6,
+     "score_s": 73.6,
+     "stop": "success",
+     "used_s": 73.6
+    },
+    "4": {
+     "episodes": 15,
+     "error": null,
+     "first_success_s": 57.6,
+     "score_s": 57.6,
+     "stop": "success",
+     "used_s": 57.6
+    },
+    "5": {
+     "episodes": 12,
+     "error": null,
+     "first_success_s": 45.6,
+     "score_s": 45.6,
+     "stop": "success",
+     "used_s": 45.6
+    },
+    "6": {
+     "episodes": 13,
+     "error": null,
+     "first_success_s": 49.6,
+     "score_s": 49.6,
+     "stop": "success",
+     "used_s": 49.6
+    },
+    "7": {
+     "episodes": 12,
+     "error": null,
+     "first_success_s": 45.6,
+     "score_s": 45.6,
+     "stop": "success",
+     "used_s": 45.6
+    },
+    "8": {
+     "episodes": 15,
+     "error": null,
+     "first_success_s": 57.6,
+     "score_s": 57.6,
+     "stop": "success",
+     "used_s": 57.6
+    },
+    "9": {
+     "episodes": 26,
+     "error": null,
+     "first_success_s": 101.6,
+     "score_s": 101.6,
+     "stop": "success",
+     "used_s": 101.6
+    }
+   },
+   "spot": {
+    "0": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.348
+    },
+    "1": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.352
+    },
+    "2": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.35
+    },
+    "3": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.354
+    },
+    "4": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.346
+    },
+    "5": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.35
+    },
+    "6": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.348
+    },
+    "7": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.352
+    },
+    "8": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.352
+    },
+    "9": {
+     "episodes": 1,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 0.352
+    }
+   }
+  },
+  "gpt6_astra_scrambled": {
+   "a1": {
+    "0": {
+     "episodes": 183,
+     "error": null,
+     "first_success_s": 725.5,
+     "score_s": 725.5,
+     "stop": "success",
+     "used_s": 725.5
+    },
+    "1": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "2": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "3": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "4": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "5": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "6": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "7": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "8": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "9": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    }
+   },
+   "barkour": {
+    "0": {
+     "episodes": 450,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.5
+    },
+    "1": {
+     "episodes": 10,
+     "error": null,
+     "first_success_s": 33.5,
+     "score_s": 33.5,
+     "stop": "success",
+     "used_s": 33.5
+    },
+    "2": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "3": {
+     "episodes": 32,
+     "error": null,
+     "first_success_s": 121.5,
+     "score_s": 121.5,
+     "stop": "success",
+     "used_s": 121.5
+    },
+    "4": {
+     "episodes": 28,
+     "error": null,
+     "first_success_s": 105.5,
+     "score_s": 105.5,
+     "stop": "success",
+     "used_s": 105.5
+    },
+    "5": {
+     "episodes": 1,
+     "error": "KeyError: 4095",
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "error",
+     "used_s": 2.1
+    },
+    "6": {
+     "episodes": 127,
+     "error": null,
+     "first_success_s": 501.5,
+     "score_s": 501.5,
+     "stop": "success",
+     "used_s": 501.5
+    },
+    "7": {
+     "episodes": 66,
+     "error": null,
+     "first_success_s": 257.5,
+     "score_s": 257.5,
+     "stop": "success",
+     "used_s": 257.5
+    },
+    "8": {
+     "episodes": 1,
+     "error": "KeyError: 4095",
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "error",
+     "used_s": 2.1
+    },
+    "9": {
+     "episodes": 1,
+     "error": "KeyError: 4095",
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "error",
+     "used_s": 2.1
+    }
+   },
+   "go1": {
+    "0": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "1": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "2": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "3": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "4": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "5": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "6": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "7": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "8": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    },
+    "9": {
+     "episodes": 6,
+     "error": null,
+     "first_success_s": 17.5,
+     "score_s": 17.5,
+     "stop": "success",
+     "used_s": 17.5
+    }
+   },
+   "spot": {
+    "0": {
+     "episodes": 465,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.592
+    },
+    "1": {
+     "episodes": 492,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.01
+    },
+    "2": {
+     "episodes": 462,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.076
+    },
+    "3": {
+     "episodes": 837,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.97
+    },
+    "4": {
+     "episodes": 451,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1794.076
+    },
+    "5": {
+     "episodes": 450,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1793.5
+    },
+    "6": {
+     "episodes": 465,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1791.318
+    },
+    "7": {
+     "episodes": 453,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1792.236
+    },
+    "8": {
+     "episodes": 467,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1647.426
+    },
+    "9": {
+     "episodes": 392,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1552.872
+    }
+   }
+  },
+  "gpt6_astra_unknown": {
+   "a1": {
+    "0": {
+     "episodes": 58,
+     "error": null,
+     "first_success_s": 160.948,
+     "score_s": 160.948,
+     "stop": "success",
+     "used_s": 160.948
+    },
+    "1": {
+     "episodes": 19,
+     "error": null,
+     "first_success_s": 49.53,
+     "score_s": 49.53,
+     "stop": "success",
+     "used_s": 49.53
+    },
+    "2": {
+     "episodes": 75,
+     "error": null,
+     "first_success_s": 229.346,
+     "score_s": 229.346,
+     "stop": "success",
+     "used_s": 229.346
+    },
+    "3": {
+     "episodes": 51,
+     "error": null,
+     "first_success_s": 119.674,
+     "score_s": 119.674,
+     "stop": "success",
+     "used_s": 119.674
+    },
+    "4": {
+     "episodes": 68,
+     "error": null,
+     "first_success_s": 203.942,
+     "score_s": 203.942,
+     "stop": "success",
+     "used_s": 203.942
+    },
+    "5": {
+     "episodes": 69,
+     "error": null,
+     "first_success_s": 215.596,
+     "score_s": 215.596,
+     "stop": "success",
+     "used_s": 215.596
+    },
+    "6": {
+     "episodes": 29,
+     "error": null,
+     "first_success_s": 78.872,
+     "score_s": 78.872,
+     "stop": "success",
+     "used_s": 78.872
+    },
+    "7": {
+     "episodes": 24,
+     "error": null,
+     "first_success_s": 67.482,
+     "score_s": 67.482,
+     "stop": "success",
+     "used_s": 67.482
+    },
+    "8": {
+     "episodes": 26,
+     "error": null,
+     "first_success_s": 78.9,
+     "score_s": 78.9,
+     "stop": "success",
+     "used_s": 78.9
+    },
+    "9": {
+     "episodes": 20,
+     "error": null,
+     "first_success_s": 48.634,
+     "score_s": 48.634,
+     "stop": "success",
+     "used_s": 48.634
+    }
+   },
+   "barkour": {
+    "0": {
+     "episodes": 41,
+     "error": null,
+     "first_success_s": 135.008,
+     "score_s": 135.008,
+     "stop": "success",
+     "used_s": 135.008
+    },
+    "1": {
+     "episodes": 42,
+     "error": null,
+     "first_success_s": 141.93,
+     "score_s": 141.93,
+     "stop": "success",
+     "used_s": 141.93
+    },
+    "2": {
+     "episodes": 27,
+     "error": null,
+     "first_success_s": 82.9,
+     "score_s": 82.9,
+     "stop": "success",
+     "used_s": 82.9
+    },
+    "3": {
+     "episodes": 37,
+     "error": null,
+     "first_success_s": 122.9,
+     "score_s": 122.9,
+     "stop": "success",
+     "used_s": 122.9
+    },
+    "4": {
+     "episodes": 67,
+     "error": null,
+     "first_success_s": 233.686,
+     "score_s": 233.686,
+     "stop": "success",
+     "used_s": 233.686
+    },
+    "5": {
+     "episodes": 66,
+     "error": null,
+     "first_success_s": 230.028,
+     "score_s": 230.028,
+     "stop": "success",
+     "used_s": 230.028
+    },
+    "6": {
+     "episodes": 55,
+     "error": null,
+     "first_success_s": 192.826,
+     "score_s": 192.826,
+     "stop": "success",
+     "used_s": 192.826
+    },
+    "7": {
+     "episodes": 49,
+     "error": null,
+     "first_success_s": 166.93,
+     "score_s": 166.93,
+     "stop": "success",
+     "used_s": 166.93
+    },
+    "8": {
+     "episodes": 66,
+     "error": null,
+     "first_success_s": 231.6,
+     "score_s": 231.6,
+     "stop": "success",
+     "used_s": 231.6
+    },
+    "9": {
+     "episodes": 34,
+     "error": null,
+     "first_success_s": 110.9,
+     "score_s": 110.9,
+     "stop": "success",
+     "used_s": 110.9
+    }
+   },
+   "go1": {
+    "0": {
+     "episodes": 118,
+     "error": null,
+     "first_success_s": 369.256,
+     "score_s": 369.256,
+     "stop": "success",
+     "used_s": 369.256
+    },
+    "1": {
+     "episodes": 494,
+     "error": null,
+     "first_success_s": 1722.752,
+     "score_s": 1722.752,
+     "stop": "success",
+     "used_s": 1722.752
+    },
+    "2": {
+     "episodes": 98,
+     "error": null,
+     "first_success_s": 287.412,
+     "score_s": 287.412,
+     "stop": "success",
+     "used_s": 287.412
+    },
+    "3": {
+     "episodes": 183,
+     "error": null,
+     "first_success_s": 516.458,
+     "score_s": 516.458,
+     "stop": "success",
+     "used_s": 516.458
+    },
+    "4": {
+     "episodes": 69,
+     "error": null,
+     "first_success_s": 193.986,
+     "score_s": 193.986,
+     "stop": "success",
+     "used_s": 193.986
+    },
+    "5": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 1641.03
+    },
+    "6": {
+     "episodes": 342,
+     "error": null,
+     "first_success_s": 1191.524,
+     "score_s": 1191.524,
+     "stop": "success",
+     "used_s": 1191.524
+    },
+    "7": {
+     "episodes": 72,
+     "error": null,
+     "first_success_s": 196.686,
+     "score_s": 196.686,
+     "stop": "success",
+     "used_s": 196.686
+    },
+    "8": {
+     "episodes": 57,
+     "error": null,
+     "first_success_s": 179.354,
+     "score_s": 179.354,
+     "stop": "success",
+     "used_s": 179.354
+    },
+    "9": {
+     "episodes": 92,
+     "error": null,
+     "first_success_s": 301.89,
+     "score_s": 301.89,
+     "stop": "success",
+     "used_s": 301.89
+    }
+   },
+   "spot": {
+    "0": {
+     "episodes": 153,
+     "error": null,
+     "first_success_s": 284.286,
+     "score_s": 284.286,
+     "stop": "success",
+     "used_s": 284.286
+    },
+    "1": {
+     "episodes": 119,
+     "error": null,
+     "first_success_s": 166.74,
+     "score_s": 166.74,
+     "stop": "success",
+     "used_s": 166.74
+    },
+    "2": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 731.618
+    },
+    "3": {
+     "episodes": 37,
+     "error": null,
+     "first_success_s": 65.662,
+     "score_s": 65.662,
+     "stop": "success",
+     "used_s": 65.662
+    },
+    "4": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 631.246
+    },
+    "5": {
+     "episodes": 24,
+     "error": null,
+     "first_success_s": 48.064,
+     "score_s": 48.064,
+     "stop": "success",
+     "used_s": 48.064
+    },
+    "6": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 775.074
+    },
+    "7": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 675.458
+    },
+    "8": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 623.304
+    },
+    "9": {
+     "episodes": 520,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "returned",
+     "used_s": 718.796
+    }
+   }
+  },
+  "no_ai_gait_model": {
+   "a1": {
+    "0": {
+     "episodes": 85,
+     "error": null,
+     "first_success_s": 332.654,
+     "score_s": 332.654,
+     "stop": "success",
+     "used_s": 332.654
+    },
+    "1": {
+     "episodes": 54,
+     "error": null,
+     "first_success_s": 210.342,
+     "score_s": 210.342,
+     "stop": "success",
+     "used_s": 210.342
+    },
+    "2": {
+     "episodes": 87,
+     "error": null,
+     "first_success_s": 334.432,
+     "score_s": 334.432,
+     "stop": "success",
+     "used_s": 334.432
+    },
+    "3": {
+     "episodes": 205,
+     "error": null,
+     "first_success_s": 797.538,
+     "score_s": 797.538,
+     "stop": "success",
+     "used_s": 797.538
+    },
+    "4": {
+     "episodes": 112,
+     "error": null,
+     "first_success_s": 435.934,
+     "score_s": 435.934,
+     "stop": "success",
+     "used_s": 435.934
+    },
+    "5": {
+     "episodes": 107,
+     "error": null,
+     "first_success_s": 426.296,
+     "score_s": 426.296,
+     "stop": "success",
+     "used_s": 426.296
+    },
+    "6": {
+     "episodes": 45,
+     "error": null,
+     "first_success_s": 179.638,
+     "score_s": 179.638,
+     "stop": "success",
+     "used_s": 179.638
+    },
+    "7": {
+     "episodes": 103,
+     "error": null,
+     "first_success_s": 407.94,
+     "score_s": 407.94,
+     "stop": "success",
+     "used_s": 407.94
+    },
+    "8": {
+     "episodes": 75,
+     "error": null,
+     "first_success_s": 294.018,
+     "score_s": 294.018,
+     "stop": "success",
+     "used_s": 294.018
+    },
+    "9": {
+     "episodes": 159,
+     "error": null,
+     "first_success_s": 629.998,
+     "score_s": 629.998,
+     "stop": "success",
+     "used_s": 629.998
+    }
+   },
+   "barkour": {
+    "0": {
+     "episodes": 202,
+     "error": null,
+     "first_success_s": 805.686,
+     "score_s": 805.686,
+     "stop": "success",
+     "used_s": 805.686
+    },
+    "1": {
+     "episodes": 64,
+     "error": null,
+     "first_success_s": 254.576,
+     "score_s": 254.576,
+     "stop": "success",
+     "used_s": 254.576
+    },
+    "2": {
+     "episodes": 250,
+     "error": null,
+     "first_success_s": 987.606,
+     "score_s": 987.606,
+     "stop": "success",
+     "used_s": 987.606
+    },
+    "3": {
+     "episodes": 38,
+     "error": null,
+     "first_success_s": 152.0,
+     "score_s": 152.0,
+     "stop": "success",
+     "used_s": 152.0
+    },
+    "4": {
+     "episodes": 45,
+     "error": null,
+     "first_success_s": 178.806,
+     "score_s": 178.806,
+     "stop": "success",
+     "used_s": 178.806
+    },
+    "5": {
+     "episodes": 55,
+     "error": null,
+     "first_success_s": 216.662,
+     "score_s": 216.662,
+     "stop": "success",
+     "used_s": 216.662
+    },
+    "6": {
+     "episodes": 107,
+     "error": null,
+     "first_success_s": 423.164,
+     "score_s": 423.164,
+     "stop": "success",
+     "used_s": 423.164
+    },
+    "7": {
+     "episodes": 90,
+     "error": null,
+     "first_success_s": 352.73,
+     "score_s": 352.73,
+     "stop": "success",
+     "used_s": 352.73
+    },
+    "8": {
+     "episodes": 69,
+     "error": null,
+     "first_success_s": 275.022,
+     "score_s": 275.022,
+     "stop": "success",
+     "used_s": 275.022
+    },
+    "9": {
+     "episodes": 90,
+     "error": null,
+     "first_success_s": 348.882,
+     "score_s": 348.882,
+     "stop": "success",
+     "used_s": 348.882
+    }
+   },
+   "go1": {
+    "0": {
+     "episodes": 463,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "1": {
+     "episodes": 93,
+     "error": null,
+     "first_success_s": 355.004,
+     "score_s": 355.004,
+     "stop": "success",
+     "used_s": 355.004
+    },
+    "2": {
+     "episodes": 457,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "3": {
+     "episodes": 463,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "4": {
+     "episodes": 462,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "5": {
+     "episodes": 457,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "6": {
+     "episodes": 456,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "budget",
+     "used_s": 1800.0
+    },
+    "7": {
+     "episodes": 429,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 1617.91
+    },
+    "8": {
+     "episodes": 389,
+     "error": null,
+     "first_success_s": 1527.282,
+     "score_s": 1527.282,
+     "stop": "success",
+     "used_s": 1527.282
+    },
+    "9": {
+     "episodes": 324,
+     "error": null,
+     "first_success_s": 1249.938,
+     "score_s": 1249.938,
+     "stop": "success",
+     "used_s": 1249.938
+    }
+   },
+   "spot": {
+    "0": {
+     "episodes": 783,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 328.99
+    },
+    "1": {
+     "episodes": 786,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 303.11
+    },
+    "2": {
+     "episodes": 766,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 310.308
+    },
+    "3": {
+     "episodes": 752,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 299.298
+    },
+    "4": {
+     "episodes": 748,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 297.906
+    },
+    "5": {
+     "episodes": 736,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 321.508
+    },
+    "6": {
+     "episodes": 738,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 333.606
+    },
+    "7": {
+     "episodes": 743,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 306.478
+    },
+    "8": {
+     "episodes": 973,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 367.984
+    },
+    "9": {
+     "episodes": 1034,
+     "error": null,
+     "first_success_s": null,
+     "score_s": 1800.0,
+     "stop": "wall clock",
+     "used_s": 413.032
+    }
+   }
+  },
+  "selfcheck": {
+   "a1": {
+    "0": {
+     "fit_error": 0.673,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.376,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "1": {
+     "fit_error": 0.645,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.267,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "2": {
+     "fit_error": 0.768,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.489,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "3": {
+     "fit_error": 0.666,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.32,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "4": {
+     "fit_error": 0.621,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.209,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "5": {
+     "fit_error": 0.667,
+     "legs_right": 1,
+     "plain_lstsq_unexplained": 0.364,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "6": {
+     "fit_error": 0.729,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.351,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "7": {
+     "fit_error": 0.619,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.256,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "8": {
+     "fit_error": 0.656,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.269,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "9": {
+     "fit_error": 0.651,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.284,
+     "probe_s": 22.9,
+     "reliable": false
+    }
+   },
+   "barkour": {
+    "0": {
+     "fit_error": 0.633,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.326,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "1": {
+     "fit_error": 0.581,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.364,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "2": {
+     "fit_error": 0.642,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.402,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "3": {
+     "fit_error": 0.581,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.316,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "4": {
+     "fit_error": 0.607,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.372,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "5": {
+     "fit_error": 0.603,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.365,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "6": {
+     "fit_error": 0.562,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.355,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "7": {
+     "fit_error": 0.609,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.343,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "8": {
+     "fit_error": 0.626,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.391,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "9": {
+     "fit_error": 0.637,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.374,
+     "probe_s": 22.9,
+     "reliable": false
+    }
+   },
+   "go1": {
+    "0": {
+     "fit_error": 0.704,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.156,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "1": {
+     "fit_error": 0.682,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.14,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "2": {
+     "fit_error": 0.757,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.275,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "3": {
+     "fit_error": 0.703,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.217,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "4": {
+     "fit_error": 0.665,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.137,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "5": {
+     "fit_error": 0.675,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.216,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "6": {
+     "fit_error": 0.732,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.215,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "7": {
+     "fit_error": 0.629,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.192,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "8": {
+     "fit_error": 0.693,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.143,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "9": {
+     "fit_error": 0.698,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.173,
+     "probe_s": 22.9,
+     "reliable": false
+    }
+   },
+   "go2": {
+    "0": {
+     "fit_error": 0.676,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.143,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "1": {
+     "fit_error": 0.688,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.296,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "2": {
+     "fit_error": 0.661,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.156,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "3": {
+     "fit_error": 0.635,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.159,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "4": {
+     "fit_error": 0.676,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.169,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "5": {
+     "fit_error": 0.58,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.176,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "6": {
+     "fit_error": 0.66,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.275,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "7": {
+     "fit_error": 0.628,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.135,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "8": {
+     "fit_error": 0.675,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.132,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "9": {
+     "fit_error": 0.667,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.153,
+     "probe_s": 22.9,
+     "reliable": false
+    }
+   },
+   "spot": {
+    "0": {
+     "fit_error": 0.711,
+     "legs_right": 1,
+     "plain_lstsq_unexplained": 0.508,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "1": {
+     "fit_error": 0.713,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.558,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "2": {
+     "fit_error": 0.725,
+     "legs_right": 1,
+     "plain_lstsq_unexplained": 0.591,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "3": {
+     "fit_error": 0.708,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.547,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "4": {
+     "fit_error": 0.69,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.553,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "5": {
+     "fit_error": 0.66,
+     "legs_right": 1,
+     "plain_lstsq_unexplained": 0.533,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "6": {
+     "fit_error": 0.662,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.482,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "7": {
+     "fit_error": 0.698,
+     "legs_right": 0,
+     "plain_lstsq_unexplained": 0.527,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "8": {
+     "fit_error": 0.618,
+     "legs_right": 4,
+     "plain_lstsq_unexplained": 0.403,
+     "probe_s": 22.9,
+     "reliable": false
+    },
+    "9": {
+     "fit_error": 0.691,
+     "legs_right": 2,
+     "plain_lstsq_unexplained": 0.548,
+     "probe_s": 22.9,
+     "reliable": false
+    }
+   }
+  }
+ },
+ "made": "BotInfo's Researcher agent: MuJoCo 3.3.7, numpy 2.0.2, Python 3.9, one Mac (arm64)"
+}

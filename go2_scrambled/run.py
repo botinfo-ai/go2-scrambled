@@ -6,7 +6,7 @@
 # no fall, feet only); 1,800 if none. A lane's score is the median over seeds 0-9. Lower wins.
 #
 #   python go2_scrambled/run.py                # the AI lanes, seeds 0-9
-#   python go2_scrambled/run.py --floors       # + the no-AI learners on all three bodies
+#   python go2_scrambled/run.py --floors       # + the no-AI learners: gait model on all three bodies, random search on known and scrambled
 #   python go2_scrambled/run.py --full-budget  # + the known-body learners given 1,800 s on each scrambled wiring
 #   python go2_scrambled/run.py --fresh        # + the AI lanes that walked, on fresh wirings 1000-1049
 #   --jobs N runs N seeds at once (default 4). --only LANE runs one lane. Run times: go2_scrambled/README.md.
